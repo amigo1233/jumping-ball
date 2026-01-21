@@ -1,0 +1,25 @@
+# CLion / JetBrains
+.idea/
+*.iml
+
+# CMake build dirs
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Build outputs
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
